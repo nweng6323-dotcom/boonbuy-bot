@@ -60,7 +60,7 @@ export const MESSAGES = [
   },
   {
     id: "etapes",
-    color: 0x1fb9c6,
+    color: 0xff9200,
     title: "🛒 Commander sur BoonBuy en 3 étapes",
     url: LINKS.affiliate,
     description: [
