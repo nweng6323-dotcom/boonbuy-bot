@@ -31,7 +31,7 @@ export const CHANNELS = [
 const REPO = process.env.GITHUB_REPOSITORY || "TON-PSEUDO/TON-REPO";
 const ASSETS =
   process.env.ASSETS_BASE ||
-  `https://raw.githubusercontent.com/${REPO}/main/assets/`;
+  `https://raw.githubusercontent.com/${REPO}/main/`;
 export const img = (f) => (!f ? undefined : f.startsWith("http") ? f : ASSETS + f);
 
 const sheetLine = LINKS.spreadsheet
