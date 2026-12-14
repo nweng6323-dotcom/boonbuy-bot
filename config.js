@@ -12,7 +12,7 @@ export const LINKS = {
 export const BRAND = {
   name: "BoonBuy Deals",
   avatar: "logo-boonbuy.png", // fichier du dossier /assets, ou une URL https://...
-  footer: "🔗 Lien d'affiliation",
+  footer: "RobbesFinds • 🔗 Lien d'affiliation",
 };
 
 // 3) TES SALONS --------------------------------------------------------
@@ -57,7 +57,6 @@ export const MESSAGES = [
       ...sheetLine,
     ].join("\n"),
     thumbnail: "logo-boonbuy.png",
-    image: "banner-1.png",
   },
   {
     id: "etapes",
@@ -73,7 +72,6 @@ export const MESSAGES = [
       ...sheetLine,
     ].join("\n"),
     thumbnail: "logo-boonbuy.png",
-    image: "banner-2.png",
   },
   {
     id: "rappel",
