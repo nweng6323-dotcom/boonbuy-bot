@@ -1,0 +1,8 @@
+{
+  "name": "boonbuy-discord-poster",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "DRY_RUN=1 node post.js", "start": "node post.js" },
+  "engines": { "node": ">=18" }
+}
