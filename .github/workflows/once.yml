@@ -1,0 +1,22 @@
+name: Envoi unique
+
+# Manuel uniquement : ne part que quand tu cliques sur "Run workflow".
+on:
+  workflow_dispatch:
+    inputs:
+      message_id:
+        description: "id du message à envoyer (offre, etapes ou rappel)"
+        default: "offre"
+
+jobs:
+  once:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node once.js
+        env:
+          WEBHOOK_ONCE: ${{ secrets.WEBHOOK_ONCE }}
+          MESSAGE_ID: ${{ inputs.message_id }}
