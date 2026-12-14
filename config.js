@@ -11,7 +11,7 @@ export const LINKS = {
 // 2) TON "BOT" (nom + avatar affichés dans Discord) --------------------
 export const BRAND = {
   name: "BoonBuy Deals",
-  avatar: "logo.png", // fichier du dossier /assets, ou une URL https://...
+  avatar: "logo-boonbuy.png", // fichier du dossier /assets, ou une URL https://...
   footer: "🔗 Lien d'affiliation",
 };
 
@@ -25,7 +25,7 @@ export const CHANNELS = [
 ];
 
 // ---------------------------------------------------------------------
-//  Images : mets tes fichiers dans /assets et écris juste leur nom.
+//  Images : mets tes fichiers à la racine du dépôt et écris juste leur nom.
 //  (Le repo GitHub doit être PUBLIC pour que Discord puisse les afficher.)
 // ---------------------------------------------------------------------
 const REPO = process.env.GITHUB_REPOSITORY || "TON-PSEUDO/TON-REPO";
@@ -44,44 +44,49 @@ const sheetLine = LINKS.spreadsheet
 export const MESSAGES = [
   {
     id: "offre",
-    color: 0x3b82f6,
-    title: "🎁 Ton compte BoonBuy, c'est par ici",
+    color: 0xff9200,
+    title: "🎁 400 € de coupons + 40 % de réduction chez BoonBuy !",
     url: LINKS.affiliate,
     description: [
-      "**Inscris-toi avec mon lien** et profite des avantages de bienvenue !",
+      "**Inscris-toi avec mon lien** et récupère tes avantages :",
+      "",
+      "💰 **400 € de coupons**",
+      "🏷️ **40 % de réduction**",
       "",
       `👉 [**Créer mon compte BoonBuy**](${LINKS.affiliate})`,
       ...sheetLine,
     ].join("\n"),
-    thumbnail: "logo.png",
-    image: "banner-blue.png",
+    thumbnail: "logo-boonbuy.png",
+    image: "banner-1.png",
   },
   {
     id: "etapes",
-    color: 0x8b5cf6,
-    title: "🛒 Commander en 3 étapes",
+    color: 0x1fb9c6,
+    title: "🛒 Commander sur BoonBuy en 3 étapes",
     url: LINKS.affiliate,
     description: [
       `**1️⃣** Crée ton compte avec [**mon lien**](${LINKS.affiliate})`,
       "**2️⃣** Envoie tes liens Taobao, 1688 ou Weidian",
       "**3️⃣** Reçois tes photos QC, regroupe tes colis et fais-toi livrer 📦",
+      "",
+      "🎁 **400 € de coupons + 40 % de réduction** avec mon lien",
       ...sheetLine,
     ].join("\n"),
-    thumbnail: "logo.png",
-    image: "banner-purple.png",
+    thumbnail: "logo-boonbuy.png",
+    image: "banner-2.png",
   },
   {
     id: "rappel",
-    color: 0xf59e0b,
+    color: 0xff9200,
     title: "⏰ Petit rappel",
     url: LINKS.affiliate,
     description: [
-      "Pas encore de compte ? **Inscris-toi en 1 minute** 👇",
+      "Pas encore de compte ? **400 € de coupons + 40 % de réduction** t'attendent 👇",
       "",
       `➜ [**Je m'inscris sur BoonBuy**](${LINKS.affiliate})`,
       "",
       "💬 Une question ? Pose-la dans le salon, on t'aide !",
     ].join("\n"),
-    thumbnail: "logo.png",
+    thumbnail: "logo-boonbuy.png",
   },
 ];
