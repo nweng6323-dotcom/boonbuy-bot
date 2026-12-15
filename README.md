@@ -65,8 +65,8 @@ Copie un bloc dans `MESSAGES` (config.js), change `id`, `title`, `description`, 
 
 ## Changer la fréquence
 Dans `post.yml`, modifie `cron` **et** `INTERVAL_HOURS` ensemble.
-Toutes les 2 h : `"0 */2 * * *"` + `"2"` · toutes les 6 h : `"0 */6 * * *"` + `"6"`.
-L'heure du cron est en **UTC**. GitHub peut décaler un run de quelques minutes (parfois plus aux heures chargées) : ce n'est pas une panne.
+Toutes les 2 h : `"17 */2 * * *"` + `"2"` · toutes les 6 h : `"17 */6 * * *"` + `"6"`.
+L'horaire actuel est `17 */3 * * *`, soit toutes les 3 h à la minute 17, en **UTC**. Cette minute évite le début d'heure, où GitHub peut retarder ou supprimer des exécutions planifiées. Les horaires GitHub Actions ne sont pas garantis à la minute près.
 
 ## Mise en forme (syntaxe Discord)
 | Tu veux | Tu écris |
